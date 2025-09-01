@@ -1,0 +1,253 @@
+/* Container for the whole search area */
+.search-container {
+  background-color: #f7f7f7;
+  padding: 25px 15px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Search box as a horizontal flex container */
+.search-box {
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 25px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+  max-width: 950px;
+  width: 100%;
+  position: relative;
+  flex-wrap: wrap; /* wrap on small screens */
+}
+
+/* Each input field block */
+.search-field {
+  flex: 1 1 200px; /* grow, shrink, basis */
+  background: #fff;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+  min-width: 180px;
+}
+
+.search-field:hover {
+  border-color: #0071c2; /* booking.com blue */
+}
+
+/* Icon styles */
+.search-field i {
+  font-size: 20px;
+  color: #0071c2;
+  margin-right: 12px;
+  min-width: 20px;
+  text-align: center;
+}
+
+/* Input inside the destination field */
+.search-field input[type="text"] {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  width: 100%;
+  cursor: text;
+}
+
+/* Date field text block */
+.date-info {
+  display: flex;
+  gap: 20px;
+  user-select: none;
+}
+
+.date-info > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.date-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+}
+
+.date-value {
+  font-size: 15px;
+  font-weight: 700;
+  color: #222;
+}
+
+/* Guest field text block */
+.guest-info {
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+}
+
+.guest-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+}
+
+.guest-value {
+  font-size: 15px;
+  font-weight: 700;
+  color: #222;
+}
+
+/* Search button */
+.search-button {
+  background-color: #0071c2;
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  font-size: 17px;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.search-button i {
+  font-size: 18px;
+}
+
+.search-button:hover {
+  background-color: #005fa3;
+}
+
+/* Date picker popup styling */
+.date-picker-container {
+  position: absolute;
+  top: 75px;
+  left: 180px;
+  background: white;
+  box-shadow: 0 10px 25px rgb(0 0 0 / 0.15);
+  border-radius: 12px;
+  padding: 15px 20px;
+  z-index: 10;
+}
+
+/* Close button for date picker */
+.close-datepicker {
+  margin-top: 12px;
+  background: #0071c2;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.close-datepicker:hover {
+  background-color: #005fa3;
+}
+
+/* Guest picker popup styling */
+.guest-picker {
+  position: absolute;
+  top: 75px;
+  left: 360px;
+  background: white;
+  box-shadow: 0 10px 25px rgb(0 0 0 / 0.15);
+  border-radius: 12px;
+  padding: 15px 20px;
+  z-index: 10;
+  min-width: 320px;
+}
+
+/* Guest option layout */
+.guest-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.guest-type {
+  font-weight: 600;
+  font-size: 15px;
+  color: #222;
+}
+
+.guest-age {
+  font-size: 11px;
+  color: #888;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+.guest-counter button {
+  background: #0071c2;
+  color: white;
+  border: none;
+  width: 30px;
+  height: 30px;
+  font-size: 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 0 6px;
+  transition: background-color 0.3s ease;
+}
+
+.guest-counter button:hover {
+  background-color: #005fa3;
+}
+
+.guest-counter span {
+  font-size: 17px;
+  min-width: 25px;
+  text-align: center;
+  display: inline-block;
+}
+
+/* Close guest picker button */
+.close-guestpicker {
+  margin-top: 15px;
+  background: #0071c2;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.close-guestpicker:hover {
+  background-color: #005fa3;
+}
+
+/* Responsive adjustments */
+@media (max-width: 800px) {
+  .search-box {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .date-picker-container,
+  .guest-picker {
+    position: static;
+    box-shadow: none;
+    padding: 10px 0;
+  }
+}

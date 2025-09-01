@@ -1,0 +1,1 @@
+you have to run activity_scraper.py and wanderwise_recommandation.py and flights_chaip_air.py 

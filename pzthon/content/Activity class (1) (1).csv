@@ -1,0 +1,656 @@
+,Unnamed: 0,Country,Continent,Activity_Class,Safty_level,Latitude,Longitude
+0,0,Afghanistan ,Asia,General Sightseeing,Very High,33.7680065,66.2385139
+1,1,Afghanistan ,Asia,Nature & Wildlife Adventures,Very High,33.7680065,66.2385139
+2,2,Afghanistan ,Asia,Adventure & Thrill,Very High,33.7680065,66.2385139
+3,3,Afghanistan ,Asia,Historical & Cultural Heritage,Very High,33.7680065,66.2385139
+4,4,Afghanistan ,Asia,Private & Luxury Tours,Very High,33.7680065,66.2385139
+5,5,Albania ,Europe,General Sightseeing,Low,41.000028,19.9999619
+6,6,Albania ,Europe,Nature & Wildlife Adventures,Low,41.000028,19.9999619
+7,7,Algeria ,Africa,General Sightseeing,Medium,28.0000272,2.9999825
+8,8,Algeria ,Africa,Nature & Wildlife Adventures,Medium,28.0000272,2.9999825
+9,9,Algeria ,Africa,Historical & Cultural Heritage,Medium,28.0000272,2.9999825
+10,10,American Samoa ,OCEANIA,General Sightseeing,Medium,-14.297124,-170.7131481
+11,11,Andorra ,Europe,Nighttime & Entertainment,Medium,42.5407167,1.5732033
+12,12,Andorra ,Europe,General Sightseeing,Medium,42.5407167,1.5732033
+13,13,Andorra ,Europe,Adventure & Thrill,Medium,42.5407167,1.5732033
+14,14,Andorra ,Europe,Private & Luxury Tours,Medium,42.5407167,1.5732033
+15,15,Angola ,Africa,General Sightseeing,Very High,-11.8775768,17.5691241
+16,16,Angola ,Africa,Water-Based Activities,Very High,-11.8775768,17.5691241
+17,17,Angola ,Africa,Nature & Wildlife Adventures,Very High,-11.8775768,17.5691241
+18,18,Anguilla ,America,General Sightseeing,Medium,18.1954947,-63.0750234
+19,19,Anguilla ,America,Nature & Wildlife Adventures,Medium,18.1954947,-63.0750234
+20,20,Anguilla ,America,Historical & Cultural Heritage,Medium,18.1954947,-63.0750234
+21,21,Antigua & Barbuda ,America,General Sightseeing,Medium,17.2234721,-61.9554608
+22,22,Antigua & Barbuda ,America,Historical & Cultural Heritage,Medium,17.2234721,-61.9554608
+23,23,Antigua & Barbuda ,America,Nighttime & Entertainment,Medium,17.2234721,-61.9554608
+24,24,Argentina ,America,General Sightseeing,Low,-34.9964963,-64.9672817
+25,25,Argentina ,America,Nighttime & Entertainment,Low,-34.9964963,-64.9672817
+26,26,Argentina ,America,Historical & Cultural Heritage,Low,-34.9964963,-64.9672817
+27,27,Argentina ,America,Food & Drink Experiences,Low,-34.9964963,-64.9672817
+28,28,Argentina ,America,Water-Based Activities,Low,-34.9964963,-64.9672817
+29,29,Argentina ,America,Nature & Wildlife Adventures,Low,-34.9964963,-64.9672817
+30,30,Armenia ,Asia,Historical & Cultural Heritage,Low,40.7696272,44.6736646
+31,31,Armenia ,Asia,General Sightseeing,Low,40.7696272,44.6736646
+32,32,Armenia ,Asia,Nature & Wildlife Adventures,Low,40.7696272,44.6736646
+33,33,Aruba ,America,General Sightseeing,Medium,12.5013629,-69.9618475
+34,34,Aruba ,America,Water-Based Activities,Medium,12.5013629,-69.9618475
+35,35,Aruba ,America,Nature & Wildlife Adventures,Medium,12.5013629,-69.9618475
+36,36,Australia ,OCEANIA,Nighttime & Entertainment,Very Low,-24.7761086,134.755
+37,37,Australia ,OCEANIA,General Sightseeing,Very Low,-24.7761086,134.755
+38,38,Australia ,OCEANIA,Water-Based Activities,Very Low,-24.7761086,134.755
+39,39,Austria ,Europe,General Sightseeing,Very Low,47.59397,14.12456
+40,40,Austria ,Europe,Nighttime & Entertainment,Very Low,47.59397,14.12456
+41,41,Austria ,Europe,Historical & Cultural Heritage,Very Low,47.59397,14.12456
+42,42,Austria ,Europe,Nature & Wildlife Adventures,Very Low,47.59397,14.12456
+43,43,Azerbaijan ,Asia,Nature & Wildlife Adventures,Medium,40.3936294,47.7872508
+44,44,Azerbaijan ,Asia,General Sightseeing,Medium,40.3936294,47.7872508
+45,45,"Bahamas, The ",America,General Sightseeing,Medium,-33.9772194,18.5569836
+46,46,"Bahamas, The ",America,Water-Based Activities,Medium,-33.9772194,18.5569836
+47,47,Bahrain ,Asia,General Sightseeing,Very Low,26.1551249,50.5344606
+48,48,Bahrain ,Asia,Nature & Wildlife Adventures,Very Low,26.1551249,50.5344606
+49,49,Barbados ,America,General Sightseeing,Very Low,13.1500331,-59.5250305
+50,50,Barbados ,America,Nighttime & Entertainment,Very Low,13.1500331,-59.5250305
+51,51,Barbados ,America,Shopping & Retail,Very Low,13.1500331,-59.5250305
+52,52,Barbados ,America,Nature & Wildlife Adventures,Very Low,13.1500331,-59.5250305
+53,53,Belarus ,Asia,Historical & Cultural Heritage,Low,53.4250605,27.6971358
+54,54,Belgium ,Europe,General Sightseeing,Very Low,50.6402809,4.6667145
+55,55,Belgium ,Europe,Water-Based Activities,Very Low,50.6402809,4.6667145
+56,56,Belgium ,Europe,Historical & Cultural Heritage,Very Low,50.6402809,4.6667145
+57,57,Belgium ,Europe,Food & Drink Experiences,Very Low,50.6402809,4.6667145
+58,58,Belgium ,Europe,Nature & Wildlife Adventures,Very Low,50.6402809,4.6667145
+59,59,Belgium ,Europe,Shopping & Retail,Very Low,50.6402809,4.6667145
+60,60,Belize ,America,Water-Based Activities,Medium,17.1204943,-88.6859028
+61,61,Belize ,America,General Sightseeing,Medium,17.1204943,-88.6859028
+62,62,Belize ,America,Nature & Wildlife Adventures,Medium,17.1204943,-88.6859028
+63,63,Benin ,Africa,General Sightseeing,Very High,9.5293472,2.2584408
+64,64,Benin ,Africa,Nighttime & Entertainment,Very High,9.5293472,2.2584408
+65,65,Benin ,Africa,Historical & Cultural Heritage,Very High,9.5293472,2.2584408
+66,66,Bermuda ,America,Water-Based Activities,Medium,32.3040273,-64.7563086
+67,67,Bermuda ,America,General Sightseeing,Medium,32.3040273,-64.7563086
+68,68,Bermuda ,America,Nature & Wildlife Adventures,Medium,32.3040273,-64.7563086
+69,69,Bhutan ,Asia,General Sightseeing,High,27.549511,90.5119273
+70,70,Bolivia ,America,General Sightseeing,High,-17.0568696,-64.9912286
+71,71,Bolivia ,America,Nature & Wildlife Adventures,High,-17.0568696,-64.9912286
+72,72,Bosnia & Herzegovina ,Europe,Nature & Wildlife Adventures,Medium,44.3053476,17.5961467
+73,73,Bosnia & Herzegovina ,Europe,General Sightseeing,Medium,44.3053476,17.5961467
+74,74,Botswana ,Africa,Nature & Wildlife Adventures,High,-23.1681782,24.5928742
+75,75,Botswana ,Africa,General Sightseeing,High,-23.1681782,24.5928742
+76,76,Brazil ,America,Nature & Wildlife Adventures,Medium,-10.3333333,-53.2
+77,77,Brazil ,America,General Sightseeing,Medium,-10.3333333,-53.2
+78,78,Brazil ,America,Nighttime & Entertainment,Medium,-10.3333333,-53.2
+79,82,Brunei ,Asia,Shopping & Retail,Medium,4.4137155,114.5653908
+80,83,Bulgaria ,Europe,General Sightseeing,Low,42.6073975,25.4856617
+81,84,Bulgaria ,Europe,Food & Drink Experiences,Low,42.6073975,25.4856617
+82,85,Burkina Faso ,Africa,General Sightseeing,Very High,12.0753083,-1.6880314
+83,86,Burkina Faso ,Africa,Food & Drink Experiences,Very High,12.0753083,-1.6880314
+84,87,Burkina Faso ,Africa,Nature & Wildlife Adventures,Very High,12.0753083,-1.6880314
+85,88,Burma ,Asia,General Sightseeing,Medium,17.1750495,95.9999652
+86,89,Burma ,Asia,Nature & Wildlife Adventures,Medium,17.1750495,95.9999652
+87,90,Burma ,Asia,Private & Luxury Tours,Medium,17.1750495,95.9999652
+88,91,Burundi ,Africa,General Sightseeing,Very High,-3.426449,29.9324519
+89,92,Burundi ,Africa,Nighttime & Entertainment,Very High,-3.426449,29.9324519
+90,93,Burundi ,Africa,Nature & Wildlife Adventures,Very High,-3.426449,29.9324519
+91,94,Cambodia ,Asia,General Sightseeing,High,12.5433216,104.8144914
+92,95,Cambodia ,Asia,Historical & Cultural Heritage,High,12.5433216,104.8144914
+93,96,Cambodia ,Asia,Nature & Wildlife Adventures,High,12.5433216,104.8144914
+94,97,Cambodia ,Asia,Nighttime & Entertainment,High,12.5433216,104.8144914
+95,98,Cameroon ,Africa,General Sightseeing,High,4.6125522,13.1535811
+96,99,Cameroon ,Africa,Nature & Wildlife Adventures,High,4.6125522,13.1535811
+97,100,Cameroon ,Africa,Water-Based Activities,High,4.6125522,13.1535811
+98,101,Canada ,America,General Sightseeing,Very Low,61.0666922,-107.991707
+99,102,Canada ,America,Nature & Wildlife Adventures,Very Low,61.0666922,-107.991707
+100,103,Cape Verde ,Africa,General Sightseeing,High,16.0000552,-24.0083947
+101,104,Cape Verde ,Africa,Water-Based Activities,High,16.0000552,-24.0083947
+102,105,Cape Verde ,Africa,Nighttime & Entertainment,High,16.0000552,-24.0083947
+103,106,Cape Verde ,Africa,Adventure & Thrill,High,16.0000552,-24.0083947
+104,107,Cayman Islands ,America,General Sightseeing,Medium,19.7031822,-79.9174627
+105,108,Cayman Islands ,America,Nature & Wildlife Adventures,Medium,19.7031822,-79.9174627
+106,114,Chad ,Africa,Nature & Wildlife Adventures,Very High,15.6134137,19.0156172
+107,115,Chad ,Africa,General Sightseeing,Very High,15.6134137,19.0156172
+108,116,Chad ,Africa,Food & Drink Experiences,Very High,15.6134137,19.0156172
+109,117,Chile ,America,General Sightseeing,Low,-31.7613365,-71.3187697
+110,118,Chile ,America,Nighttime & Entertainment,Low,-31.7613365,-71.3187697
+111,119,Chile ,America,Historical & Cultural Heritage,Low,-31.7613365,-71.3187697
+112,120,China ,Asia,General Sightseeing,Medium,35.0000663,104.999955
+113,121,China ,Asia,Historical & Cultural Heritage,Medium,35.0000663,104.999955
+114,122,China ,Asia,Nature & Wildlife Adventures,Medium,35.0000663,104.999955
+115,123,Colombia ,America,General Sightseeing,Medium,4.099917,-72.9088133
+116,124,Colombia ,America,Nature & Wildlife Adventures,Medium,4.099917,-72.9088133
+117,125,Colombia ,America,Historical & Cultural Heritage,Medium,4.099917,-72.9088133
+118,126,Comoros ,Africa,General Sightseeing,Very High,-12.2045176,44.2832964
+119,127,Comoros ,Africa,Nature & Wildlife Adventures,Very High,-12.2045176,44.2832964
+120,128,Comoros ,Africa,Adventure & Thrill,Very High,-12.2045176,44.2832964
+121,137,Cook Islands ,OCEANIA,Nature & Wildlife Adventures,Medium,-19.9969716,-157.7858714
+122,138,Cook Islands ,OCEANIA,Water-Based Activities,Medium,-19.9969716,-157.7858714
+123,139,Cook Islands ,OCEANIA,General Sightseeing,Medium,-19.9969716,-157.7858714
+124,140,Costa Rica ,America,General Sightseeing,Low,10.2735633,-84.0739102
+125,141,Costa Rica ,America,Nature & Wildlife Adventures,Low,10.2735633,-84.0739102
+126,142,Costa Rica ,America,Water-Based Activities,Low,10.2735633,-84.0739102
+127,143,Costa Rica ,America,Historical & Cultural Heritage,Low,10.2735633,-84.0739102
+128,144,Cote d'Ivoire ,Africa,General Sightseeing,High,7.9897371,-5.5679458
+129,145,Cote d'Ivoire ,Africa,Water-Based Activities,High,7.9897371,-5.5679458
+130,146,Croatia ,Europe,General Sightseeing,Low,45.3658443,15.6575209
+131,147,Croatia ,Europe,Nature & Wildlife Adventures,Low,45.3658443,15.6575209
+132,148,Cuba ,America,General Sightseeing,Low,23.0131338,-80.8328748
+133,149,Cuba ,America,Nature & Wildlife Adventures,Low,23.0131338,-80.8328748
+134,150,Cuba ,America,Historical & Cultural Heritage,Low,23.0131338,-80.8328748
+135,151,Cyprus ,Asia,General Sightseeing,Very Low,34.9174159,32.8899027
+136,152,Cyprus ,Asia,Nature & Wildlife Adventures,Very Low,34.9174159,32.8899027
+137,153,Cyprus ,Asia,Water-Based Activities,Very Low,34.9174159,32.8899027
+138,154,Czech Republic ,Europe,General Sightseeing,Very Low,49.7439047,15.3381061
+139,155,Czech Republic ,Europe,Historical & Cultural Heritage,Very Low,49.7439047,15.3381061
+140,156,Denmark ,Europe,General Sightseeing,Very Low,55.670249,10.3333283
+141,157,Denmark ,Europe,Nature & Wildlife Adventures,Very Low,55.670249,10.3333283
+142,158,Denmark ,Europe,Historical & Cultural Heritage,Very Low,55.670249,10.3333283
+143,159,Djibouti ,Africa,General Sightseeing,High,11.8145966,42.8453061
+144,160,Djibouti ,Africa,Nature & Wildlife Adventures,High,11.8145966,42.8453061
+145,161,Djibouti ,Africa,Water-Based Activities,High,11.8145966,42.8453061
+146,162,Dominica ,America,General Sightseeing,Medium,15.4113138,-61.3653618
+147,163,Dominica ,America,Nature & Wildlife Adventures,Medium,15.4113138,-61.3653618
+148,164,Dominica ,America,Historical & Cultural Heritage,Medium,15.4113138,-61.3653618
+149,165,Dominican Republic ,America,Food & Drink Experiences,Medium,19.0974031,-70.3028026
+150,166,Dominican Republic ,America,General Sightseeing,Medium,19.0974031,-70.3028026
+151,167,Dominican Republic ,America,Nature & Wildlife Adventures,Medium,19.0974031,-70.3028026
+152,168,Dominican Republic ,America,Nighttime & Entertainment,Medium,19.0974031,-70.3028026
+153,169,Dominican Republic ,America,Adventure & Thrill,Medium,19.0974031,-70.3028026
+154,170,East Timor ,Asia,General Sightseeing,Medium,-8.7443169,126.063482
+155,171,East Timor ,Asia,Nature & Wildlife Adventures,Medium,-8.7443169,126.063482
+156,172,East Timor ,Asia,Water-Based Activities,Medium,-8.7443169,126.063482
+157,173,Ecuador ,America,Nature & Wildlife Adventures,Medium,-1.3397668,-79.3666965
+158,174,Ecuador ,America,General Sightseeing,Medium,-1.3397668,-79.3666965
+159,175,Ecuador ,America,Historical & Cultural Heritage,Medium,-1.3397668,-79.3666965
+160,176,Egypt ,Africa,Adventure & Thrill,Low,26.2540493,29.2675469
+161,177,Egypt ,Africa,General Sightseeing,Low,26.2540493,29.2675469
+162,178,Egypt ,Africa,Water-Based Activities,Low,26.2540493,29.2675469
+163,179,Egypt ,Africa,Shopping & Retail,Low,26.2540493,29.2675469
+164,180,Egypt ,Africa,Historical & Cultural Heritage,Low,26.2540493,29.2675469
+165,181,Egypt ,Africa,Nature & Wildlife Adventures,Low,26.2540493,29.2675469
+166,182,El Salvador ,America,General Sightseeing,Medium,13.8000382,-88.9140683
+167,183,El Salvador ,America,Adventure & Thrill,Medium,13.8000382,-88.9140683
+168,184,El Salvador ,America,Nature & Wildlife Adventures,Medium,13.8000382,-88.9140683
+169,185,Equatorial Guinea ,Africa,Nature & Wildlife Adventures,Medium,1.613172,10.5170357
+170,186,Equatorial Guinea ,Africa,General Sightseeing,Medium,1.613172,10.5170357
+171,187,Equatorial Guinea ,Africa,Water-Based Activities,Medium,1.613172,10.5170357
+172,188,Equatorial Guinea ,Africa,Adventure & Thrill,Medium,1.613172,10.5170357
+173,189,Equatorial Guinea ,Africa,Historical & Cultural Heritage,Medium,1.613172,10.5170357
+174,190,Eritrea ,Africa,General Sightseeing,Very High,15.9500319,37.9999668
+175,191,Eritrea ,Africa,Nature & Wildlife Adventures,Very High,15.9500319,37.9999668
+176,192,Eritrea ,Africa,Water-Based Activities,Very High,15.9500319,37.9999668
+177,193,Eritrea ,Africa,Food & Drink Experiences,Very High,15.9500319,37.9999668
+178,194,Estonia ,Europe,Nature & Wildlife Adventures,Low,58.7523778,25.3319078
+179,195,Estonia ,Europe,General Sightseeing,Low,58.7523778,25.3319078
+180,196,Ethiopia ,Africa,General Sightseeing,Very High,10.2116702,38.6521203
+181,197,Ethiopia ,Africa,Nature & Wildlife Adventures,Very High,10.2116702,38.6521203
+182,198,Faroe Islands ,Europe,General Sightseeing,Medium,62.1988704,-6.8178451
+183,199,Faroe Islands ,Europe,Nature & Wildlife Adventures,Medium,62.1988704,-6.8178451
+184,200,Fiji ,OCEANIA,General Sightseeing,Medium,-18.1239696,179.0122737
+185,201,Fiji ,OCEANIA,Nighttime & Entertainment,Medium,-18.1239696,179.0122737
+186,202,Fiji ,OCEANIA,Water-Based Activities,Medium,-18.1239696,179.0122737
+187,203,Finland ,Europe,General Sightseeing,Very Low,63.2467777,25.9209164
+188,204,Finland ,Europe,Nighttime & Entertainment,Very Low,63.2467777,25.9209164
+189,205,Finland ,Europe,Nature & Wildlife Adventures,Very Low,63.2467777,25.9209164
+190,206,France ,Europe,General Sightseeing,Very Low,46.603354,1.8883335
+191,207,France ,Europe,Nature & Wildlife Adventures,Very Low,46.603354,1.8883335
+192,208,France ,Europe,Historical & Cultural Heritage,Very Low,46.603354,1.8883335
+193,209,France ,Europe,Water-Based Activities,Very Low,46.603354,1.8883335
+194,210,France ,Europe,Nighttime & Entertainment,Very Low,46.603354,1.8883335
+195,211,French Guiana ,America,General Sightseeing,Medium,4.0039882,-52.999998
+196,212,French Guiana ,America,Adventure & Thrill,Medium,4.0039882,-52.999998
+197,213,French Guiana ,America,Nature & Wildlife Adventures,Medium,4.0039882,-52.999998
+198,214,French Guiana ,America,Historical & Cultural Heritage,Medium,4.0039882,-52.999998
+199,215,French Polynesia ,OCEANIA,Nature & Wildlife Adventures,Medium,-17.0243749,-144.6434898
+200,216,French Polynesia ,OCEANIA,General Sightseeing,Medium,-17.0243749,-144.6434898
+201,217,French Polynesia ,OCEANIA,Water-Based Activities,Medium,-17.0243749,-144.6434898
+202,218,Gabon ,Africa,General Sightseeing,High,-0.8999695,11.6899699
+203,219,Gabon ,Africa,Nature & Wildlife Adventures,High,-0.8999695,11.6899699
+204,220,Gabon ,Africa,Shopping & Retail,High,-0.8999695,11.6899699
+205,221,"Gambia, The ",Africa,General Sightseeing,Medium,51.5038433,-0.1027945
+206,222,"Gambia, The ",Africa,Nature & Wildlife Adventures,Medium,51.5038433,-0.1027945
+207,223,"Gambia, The ",Africa,Food & Drink Experiences,Medium,51.5038433,-0.1027945
+208,224,"Gambia, The ",Africa,Historical & Cultural Heritage,Medium,51.5038433,-0.1027945
+209,225,Gaza Strip ,Asia,General Sightseeing,Medium,31.4432234,34.360007
+210,226,Gaza Strip ,Asia,Private & Luxury Tours,Medium,31.4432234,34.360007
+211,227,Gaza Strip ,Asia,Nature & Wildlife Adventures,Medium,31.4432234,34.360007
+212,228,Georgia ,Asia,General Sightseeing,Medium,32.3293809,-83.1137366
+213,229,Georgia ,Asia,Nature & Wildlife Adventures,Medium,32.3293809,-83.1137366
+214,230,Georgia ,Asia,Food & Drink Experiences,Medium,32.3293809,-83.1137366
+215,231,Germany ,Europe,General Sightseeing,Very Low,51.1638175,10.4478313
+216,232,Germany ,Europe,Historical & Cultural Heritage,Very Low,51.1638175,10.4478313
+217,233,Germany ,Europe,Nature & Wildlife Adventures,Very Low,51.1638175,10.4478313
+218,234,Ghana ,Africa,General Sightseeing,High,8.0300284,-1.0800271
+219,235,Ghana ,Africa,Historical & Cultural Heritage,High,8.0300284,-1.0800271
+220,236,Ghana ,Africa,Nature & Wildlife Adventures,High,8.0300284,-1.0800271
+221,237,Ghana ,Africa,Nighttime & Entertainment,High,8.0300284,-1.0800271
+222,238,Gibraltar ,Europe,General Sightseeing,Medium,36.1285933,-5.3474761
+223,239,Gibraltar ,Europe,Nature & Wildlife Adventures,Medium,36.1285933,-5.3474761
+224,240,Gibraltar ,Europe,Private & Luxury Tours,Medium,36.1285933,-5.3474761
+225,241,Greece ,Europe,General Sightseeing,Low,38.9953683,21.9877132
+226,242,Greece ,Europe,Historical & Cultural Heritage,Low,38.9953683,21.9877132
+227,243,Greenland ,America,Water-Based Activities,Medium,71.8171799,-40.4342857
+228,244,Grenada ,America,General Sightseeing,Medium,12.1360374,-61.6904045
+229,245,Grenada ,America,Nature & Wildlife Adventures,Medium,12.1360374,-61.6904045
+230,246,Guadeloupe ,America,Nighttime & Entertainment,Medium,16.2528827,-61.5686855
+231,247,Guadeloupe ,America,General Sightseeing,Medium,16.2528827,-61.5686855
+232,248,Guadeloupe ,America,Nature & Wildlife Adventures,Medium,16.2528827,-61.5686855
+233,249,Guadeloupe ,America,Food & Drink Experiences,Medium,16.2528827,-61.5686855
+234,250,Guadeloupe ,America,Water-Based Activities,Medium,16.2528827,-61.5686855
+235,251,Guam ,OCEANIA,Water-Based Activities,Medium,13.4499943,144.7651677
+236,252,Guam ,OCEANIA,General Sightseeing,Medium,13.4499943,144.7651677
+237,253,Guam ,OCEANIA,Private & Luxury Tours,Medium,13.4499943,144.7651677
+238,254,Guam ,OCEANIA,Nature & Wildlife Adventures,Medium,13.4499943,144.7651677
+239,255,Guatemala ,America,General Sightseeing,High,15.5855545,-90.345759
+240,256,Guatemala ,America,Nature & Wildlife Adventures,High,15.5855545,-90.345759
+241,257,Guatemala ,America,Nighttime & Entertainment,High,15.5855545,-90.345759
+242,258,Guernsey ,Europe,General Sightseeing,Medium,49.4622912,-2.5812023
+243,259,Guinea-Bissau ,Africa,General Sightseeing,Very High,11.815215,-15.2351044
+244,260,Guyana ,America,General Sightseeing,Medium,4.8417097,-58.6416891
+245,261,Haiti ,America,General Sightseeing,Very High,19.1399952,-72.3570972
+246,262,Haiti ,America,Water-Based Activities,Very High,19.1399952,-72.3570972
+247,263,Haiti ,America,Nature & Wildlife Adventures,Very High,19.1399952,-72.3570972
+248,264,Honduras ,America,General Sightseeing,High,15.2572432,-86.0755145
+249,265,Honduras ,America,Water-Based Activities,High,15.2572432,-86.0755145
+250,266,Honduras ,America,Adventure & Thrill,High,15.2572432,-86.0755145
+251,267,Honduras ,America,Food & Drink Experiences,High,15.2572432,-86.0755145
+252,268,Hong Kong ,Asia,General Sightseeing,Medium,22.350627,114.1849161
+253,269,Hong Kong ,Asia,Nature & Wildlife Adventures,Medium,22.350627,114.1849161
+254,270,Hong Kong ,Asia,Nighttime & Entertainment,Medium,22.350627,114.1849161
+255,271,Hong Kong ,Asia,Water-Based Activities,Medium,22.350627,114.1849161
+256,272,Hungary ,Europe,General Sightseeing,Very Low,47.1817585,19.5060937
+257,273,Hungary ,Europe,Food & Drink Experiences,Very Low,47.1817585,19.5060937
+258,274,Hungary ,Europe,Historical & Cultural Heritage,Very Low,47.1817585,19.5060937
+259,275,Hungary ,Europe,Nighttime & Entertainment,Very Low,47.1817585,19.5060937
+260,276,Iceland ,Europe,General Sightseeing,Very Low,64.9841821,-18.1059013
+261,277,Iceland ,Europe,Nature & Wildlife Adventures,Very Low,64.9841821,-18.1059013
+262,278,India ,Asia,General Sightseeing,High,22.3511148,78.6677428
+263,279,India ,Asia,Private & Luxury Tours,High,22.3511148,78.6677428
+264,280,India ,Asia,Nature & Wildlife Adventures,High,22.3511148,78.6677428
+265,281,Indonesia ,Asia,General Sightseeing,High,-2.4833826,117.8902853
+266,282,Indonesia ,Asia,Historical & Cultural Heritage,High,-2.4833826,117.8902853
+267,283,Indonesia ,Asia,Water-Based Activities,High,-2.4833826,117.8902853
+268,284,Indonesia ,Asia,Nature & Wildlife Adventures,High,-2.4833826,117.8902853
+269,285,Iran ,Asia,General Sightseeing,Low,32.6475314,54.5643516
+270,286,Iran ,Asia,Adventure & Thrill,Low,32.6475314,54.5643516
+271,287,Iran ,Asia,Historical & Cultural Heritage,Low,32.6475314,54.5643516
+272,288,Iran ,Asia,Water-Based Activities,Low,32.6475314,54.5643516
+273,289,Iraq ,Asia,General Sightseeing,Medium,33.0955793,44.1749775
+274,290,Ireland ,Europe,General Sightseeing,Very Low,52.865196,-7.9794599
+275,291,Ireland ,Europe,Nature & Wildlife Adventures,Very Low,52.865196,-7.9794599
+276,292,Isle of Man ,Europe,General Sightseeing,Medium,54.1936805,-4.5591148
+277,293,Isle of Man ,Europe,Private & Luxury Tours,Medium,54.1936805,-4.5591148
+278,294,Italy ,Europe,Historical & Cultural Heritage,Low,42.6384261,12.674297
+279,295,Italy ,Europe,General Sightseeing,Low,42.6384261,12.674297
+280,296,Italy ,Europe,Water-Based Activities,Low,42.6384261,12.674297
+281,297,Jamaica ,America,General Sightseeing,Medium,18.1850507,-77.3947693
+282,298,Jamaica ,America,Water-Based Activities,Medium,18.1850507,-77.3947693
+283,299,Jamaica ,America,Nighttime & Entertainment,Medium,18.1850507,-77.3947693
+284,300,Jamaica ,America,Nature & Wildlife Adventures,Medium,18.1850507,-77.3947693
+285,301,Japan ,Asia,General Sightseeing,Very Low,36.5748441,139.2394179
+286,302,Japan ,Asia,Nighttime & Entertainment,Very Low,36.5748441,139.2394179
+287,303,Japan ,Asia,Food & Drink Experiences,Very Low,36.5748441,139.2394179
+288,304,Jersey ,Europe,General Sightseeing,Medium,49.2214561,-2.1358386
+289,305,Jersey ,Europe,Historical & Cultural Heritage,Medium,49.2214561,-2.1358386
+290,306,Jordan ,Asia,General Sightseeing,Medium,31.1667049,36.941628
+291,307,Jordan ,Asia,Water-Based Activities,Medium,31.1667049,36.941628
+292,308,Kazakhstan ,Asia,Nature & Wildlife Adventures,Low,48.1012954,66.7780818
+293,309,Kazakhstan ,Asia,General Sightseeing,Low,48.1012954,66.7780818
+294,310,Kazakhstan ,Asia,Historical & Cultural Heritage,Low,48.1012954,66.7780818
+295,311,Kenya ,Africa,Nature & Wildlife Adventures,Very High,1.4419683,38.4313975
+296,312,Kenya ,Africa,General Sightseeing,Very High,1.4419683,38.4313975
+297,313,Kenya ,Africa,Water-Based Activities,Very High,1.4419683,38.4313975
+298,314,Kiribati ,OCEANIA,General Sightseeing,High,0.3448612,173.6641773
+299,315,Kiribati ,OCEANIA,Nature & Wildlife Adventures,High,0.3448612,173.6641773
+300,316,Kiribati ,OCEANIA,Water-Based Activities,High,0.3448612,173.6641773
+301,317,"Korea, North ",Asia,General Sightseeing,Medium,41.69817,-83.4789435
+302,318,"Korea, North ",Asia,Nature & Wildlife Adventures,Medium,41.69817,-83.4789435
+303,319,"Korea, South ",Asia,General Sightseeing,Medium,-30.5159999,151.6652595
+304,320,"Korea, South ",Asia,Historical & Cultural Heritage,Medium,-30.5159999,151.6652595
+305,321,Kuwait ,Asia,General Sightseeing,Very Low,29.2733964,47.4979476
+306,322,Kuwait ,Asia,Adventure & Thrill,Very Low,29.2733964,47.4979476
+307,323,Kyrgyzstan ,Asia,General Sightseeing,Medium,41.5089324,74.724091
+308,324,Kyrgyzstan ,Asia,Nature & Wildlife Adventures,Medium,41.5089324,74.724091
+309,325,Kyrgyzstan ,Asia,Historical & Cultural Heritage,Medium,41.5089324,74.724091
+310,326,Laos ,Asia,General Sightseeing,High,20.0171109,103.378253
+311,327,Laos ,Asia,Nature & Wildlife Adventures,High,20.0171109,103.378253
+312,328,Laos ,Asia,Adventure & Thrill,High,20.0171109,103.378253
+313,329,Laos ,Asia,Water-Based Activities,High,20.0171109,103.378253
+314,330,Laos ,Asia,Historical & Cultural Heritage,High,20.0171109,103.378253
+315,331,Latvia ,Europe,General Sightseeing,Low,56.8406494,24.7537645
+316,332,Latvia ,Europe,Historical & Cultural Heritage,Low,56.8406494,24.7537645
+317,333,Latvia ,Europe,Nighttime & Entertainment,Low,56.8406494,24.7537645
+318,334,Lebanon ,Asia,General Sightseeing,Low,33.8750629,35.843409
+319,335,Lebanon ,Asia,Nature & Wildlife Adventures,Low,33.8750629,35.843409
+320,336,Lebanon ,Asia,Historical & Cultural Heritage,Low,33.8750629,35.843409
+321,337,Lesotho ,Africa,General Sightseeing,Very High,-29.6039267,28.3350193
+322,338,Lesotho ,Africa,Nighttime & Entertainment,Very High,-29.6039267,28.3350193
+323,339,Lesotho ,Africa,Nature & Wildlife Adventures,Very High,-29.6039267,28.3350193
+324,340,Liberia ,Africa,General Sightseeing,Very High,5.7499721,-9.3658524
+325,341,Liberia ,Africa,Nature & Wildlife Adventures,Very High,5.7499721,-9.3658524
+326,342,Liberia ,Africa,Water-Based Activities,Very High,5.7499721,-9.3658524
+327,343,Liberia ,Africa,Historical & Cultural Heritage,Very High,5.7499721,-9.3658524
+328,344,Libya ,Africa,Private & Luxury Tours,Medium,26.8234472,18.1236723
+329,345,Libya ,Africa,General Sightseeing,Medium,26.8234472,18.1236723
+330,346,Libya ,Africa,Nature & Wildlife Adventures,Medium,26.8234472,18.1236723
+331,347,Liechtenstein ,Europe,Nature & Wildlife Adventures,Medium,47.1416307,9.5531527
+332,348,Liechtenstein ,Europe,General Sightseeing,Medium,47.1416307,9.5531527
+333,349,Liechtenstein ,Europe,Private & Luxury Tours,Medium,47.1416307,9.5531527
+334,350,Liechtenstein ,Europe,Food & Drink Experiences,Medium,47.1416307,9.5531527
+335,351,Lithuania ,Europe,General Sightseeing,Low,55.3500003,23.7499997
+336,352,Lithuania ,Europe,Historical & Cultural Heritage,Low,55.3500003,23.7499997
+337,353,Lithuania ,Europe,Adventure & Thrill,Low,55.3500003,23.7499997
+338,354,Lithuania ,Europe,Water-Based Activities,Low,55.3500003,23.7499997
+339,355,Luxembourg ,Europe,General Sightseeing,Very Low,49.8158683,6.1296751
+340,356,Luxembourg ,Europe,Historical & Cultural Heritage,Very Low,49.8158683,6.1296751
+341,357,Luxembourg ,Europe,Water-Based Activities,Very Low,49.8158683,6.1296751
+342,358,Luxembourg ,Europe,Food & Drink Experiences,Very Low,49.8158683,6.1296751
+343,359,Macau ,Asia,Nighttime & Entertainment,Medium,22.1757605,113.5514142
+344,360,Macau ,Asia,General Sightseeing,Medium,22.1757605,113.5514142
+345,361,Macau ,Asia,Water-Based Activities,Medium,22.1757605,113.5514142
+346,362,Macau ,Asia,Private & Luxury Tours,Medium,22.1757605,113.5514142
+347,363,Macedonia ,Europe,General Sightseeing,Medium,41.1927739,-95.4256198
+348,364,Macedonia ,Europe,Historical & Cultural Heritage,Medium,41.1927739,-95.4256198
+349,365,Madagascar ,Africa,General Sightseeing,Very High,-18.9249604,46.4416422
+350,366,Madagascar ,Africa,Nature & Wildlife Adventures,Very High,-18.9249604,46.4416422
+351,367,Malawi ,Africa,General Sightseeing,Very High,-13.2687204,33.9301963
+352,368,Malaysia ,Asia,General Sightseeing,Low,4.5693754,102.2656823
+353,369,Malaysia ,Asia,Nature & Wildlife Adventures,Low,4.5693754,102.2656823
+354,370,Maldives ,Asia,Water-Based Activities,Medium,3.7203503,73.2244152
+355,371,Maldives ,Asia,General Sightseeing,Medium,3.7203503,73.2244152
+356,372,Mali ,Africa,General Sightseeing,Very High,16.3700359,-2.2900239
+357,373,Mali ,Africa,Nature & Wildlife Adventures,Very High,16.3700359,-2.2900239
+358,374,Malta ,Europe,General Sightseeing,Very Low,35.8885993,14.4476911
+359,375,Malta ,Europe,Nature & Wildlife Adventures,Very Low,35.8885993,14.4476911
+360,376,Malta ,Europe,Water-Based Activities,Very Low,35.8885993,14.4476911
+361,377,Marshall Islands ,OCEANIA,General Sightseeing,Medium,8.9995549,168.0002575
+362,378,Marshall Islands ,OCEANIA,Nature & Wildlife Adventures,Medium,8.9995549,168.0002575
+363,379,Martinique ,America,Water-Based Activities,Medium,14.6113732,-60.9620777
+364,380,Martinique ,America,General Sightseeing,Medium,14.6113732,-60.9620777
+365,381,Martinique ,America,Historical & Cultural Heritage,Medium,14.6113732,-60.9620777
+366,382,Martinique ,America,Nature & Wildlife Adventures,Medium,14.6113732,-60.9620777
+367,383,Mauritania ,Africa,General Sightseeing,Very High,20.2540382,-9.2399263
+368,384,Mauritania ,Africa,Nature & Wildlife Adventures,Very High,20.2540382,-9.2399263
+369,385,Mauritius ,Africa,Water-Based Activities,Low,-20.2759451,57.5703566
+370,386,Mauritius ,Africa,General Sightseeing,Low,-20.2759451,57.5703566
+371,387,Mauritius ,Africa,Nature & Wildlife Adventures,Low,-20.2759451,57.5703566
+372,388,Mayotte ,Africa,General Sightseeing,Medium,-12.823048,45.1520755
+373,389,Mayotte ,Africa,Historical & Cultural Heritage,Medium,-12.823048,45.1520755
+374,390,Mayotte ,Africa,Water-Based Activities,Medium,-12.823048,45.1520755
+375,391,Mayotte ,Africa,Nature & Wildlife Adventures,Medium,-12.823048,45.1520755
+376,392,Mexico ,America,General Sightseeing,Medium,23.6585116,-102.0077097
+377,393,Mexico ,America,Water-Based Activities,Medium,23.6585116,-102.0077097
+378,394,Mexico ,America,Nature & Wildlife Adventures,Medium,23.6585116,-102.0077097
+379,395,Mexico ,America,Historical & Cultural Heritage,Medium,23.6585116,-102.0077097
+380,396,Mexico ,America,Food & Drink Experiences,Medium,23.6585116,-102.0077097
+381,402,Moldova ,Asia,Historical & Cultural Heritage,Medium,47.2879608,28.5670941
+382,403,Moldova ,Asia,Food & Drink Experiences,Medium,47.2879608,28.5670941
+383,404,Moldova ,Asia,General Sightseeing,Medium,47.2879608,28.5670941
+384,405,Moldova ,Asia,Nature & Wildlife Adventures,Medium,47.2879608,28.5670941
+385,406,Monaco ,Europe,General Sightseeing,Medium,43.7323492,7.4276832
+386,407,Monaco ,Europe,Historical & Cultural Heritage,Medium,43.7323492,7.4276832
+387,408,Monaco ,Europe,Water-Based Activities,Medium,43.7323492,7.4276832
+388,409,Monaco ,Europe,Nature & Wildlife Adventures,Medium,43.7323492,7.4276832
+389,410,Mongolia ,Asia,General Sightseeing,High,46.8250388,103.8499736
+390,411,Mongolia ,Asia,Nature & Wildlife Adventures,High,46.8250388,103.8499736
+391,412,Mongolia ,Asia,Historical & Cultural Heritage,High,46.8250388,103.8499736
+392,413,Montserrat ,America,General Sightseeing,Medium,16.7417041,-62.1916844
+393,414,Montserrat ,America,Nighttime & Entertainment,Medium,16.7417041,-62.1916844
+394,415,Montserrat ,America,Historical & Cultural Heritage,Medium,16.7417041,-62.1916844
+395,416,Montserrat ,America,Food & Drink Experiences,Medium,16.7417041,-62.1916844
+396,417,Montserrat ,America,Nature & Wildlife Adventures,Medium,16.7417041,-62.1916844
+397,418,Montserrat ,America,Private & Luxury Tours,Medium,16.7417041,-62.1916844
+398,419,Montserrat ,America,Adventure & Thrill,Medium,16.7417041,-62.1916844
+399,420,Morocco ,Africa,Nature & Wildlife Adventures,Medium,28.3347722,-10.3713379
+400,421,Morocco ,Africa,General Sightseeing,Medium,28.3347722,-10.3713379
+401,422,Morocco ,Africa,Water-Based Activities,Medium,28.3347722,-10.3713379
+402,423,Morocco ,Africa,Historical & Cultural Heritage,Medium,28.3347722,-10.3713379
+403,424,Mozambique ,Africa,General Sightseeing,Very High,-19.302233,34.9144977
+404,425,Mozambique ,Africa,Nature & Wildlife Adventures,Very High,-19.302233,34.9144977
+405,426,Namibia ,Africa,General Sightseeing,High,-23.2335499,17.3231107
+406,427,Namibia ,Africa,Nature & Wildlife Adventures,High,-23.2335499,17.3231107
+407,428,Namibia ,Africa,Historical & Cultural Heritage,High,-23.2335499,17.3231107
+408,429,Nauru ,OCEANIA,General Sightseeing,Medium,-0.5252306,166.9324426
+409,430,Nauru ,OCEANIA,Food & Drink Experiences,Medium,-0.5252306,166.9324426
+410,431,Nauru ,OCEANIA,Nature & Wildlife Adventures,Medium,-0.5252306,166.9324426
+411,432,Nepal ,Asia,General Sightseeing,Very High,28.3780464,83.9999901
+412,433,Nepal ,Asia,Nature & Wildlife Adventures,Very High,28.3780464,83.9999901
+413,434,Netherlands ,Europe,Historical & Cultural Heritage,Very Low,52.2434979,5.6343227
+414,435,Netherlands ,Europe,General Sightseeing,Very Low,52.2434979,5.6343227
+415,436,Netherlands Antilles ,America,General Sightseeing,Medium,12.1845,-68.6607923
+416,437,Netherlands Antilles ,America,Private & Luxury Tours,Medium,12.1845,-68.6607923
+417,438,New Caledonia ,OCEANIA,General Sightseeing,Medium,-20.6378428,161.2117626
+418,439,New Caledonia ,OCEANIA,Water-Based Activities,Medium,-20.6378428,161.2117626
+419,440,New Caledonia ,OCEANIA,Food & Drink Experiences,Medium,-20.6378428,161.2117626
+420,441,New Caledonia ,OCEANIA,Nature & Wildlife Adventures,Medium,-20.6378428,161.2117626
+421,442,New Zealand ,OCEANIA,General Sightseeing,Very Low,-41.5000831,172.8344077
+422,443,New Zealand ,OCEANIA,Food & Drink Experiences,Very Low,-41.5000831,172.8344077
+423,444,New Zealand ,OCEANIA,Nature & Wildlife Adventures,Very Low,-41.5000831,172.8344077
+424,445,New Zealand ,OCEANIA,Water-Based Activities,Very Low,-41.5000831,172.8344077
+425,446,New Zealand ,OCEANIA,Nighttime & Entertainment,Very Low,-41.5000831,172.8344077
+426,447,Nicaragua ,America,General Sightseeing,High,12.6090157,-85.2936911
+427,448,Nicaragua ,America,Nature & Wildlife Adventures,High,12.6090157,-85.2936911
+428,449,Nicaragua ,America,Adventure & Thrill,High,12.6090157,-85.2936911
+429,450,Niger ,Africa,Water-Based Activities,Very High,17.7356214,9.3238432
+430,451,Niger ,Africa,General Sightseeing,Very High,17.7356214,9.3238432
+431,452,Niger ,Africa,Nature & Wildlife Adventures,Very High,17.7356214,9.3238432
+432,453,Nigeria ,Africa,General Sightseeing,Very High,9.6000359,7.9999721
+433,454,Nigeria ,Africa,Historical & Cultural Heritage,Very High,9.6000359,7.9999721
+434,455,Nigeria ,Africa,Shopping & Retail,Very High,9.6000359,7.9999721
+435,456,N. Mariana Islands ,OCEANIA,Nature & Wildlife Adventures,Medium,28.4521894,-16.2867769
+436,458,N. Mariana Islands ,OCEANIA,Historical & Cultural Heritage,Medium,28.4521894,-16.2867769
+437,459,Norway ,Europe,General Sightseeing,Very Low,61.1529386,8.7876653
+438,460,Norway ,Europe,Nature & Wildlife Adventures,Very Low,61.1529386,8.7876653
+439,461,Norway ,Europe,Water-Based Activities,Very Low,61.1529386,8.7876653
+440,462,Oman ,Asia,Water-Based Activities,Low,21.0000287,57.0036901
+441,463,Oman ,Asia,General Sightseeing,Low,21.0000287,57.0036901
+442,464,Pakistan ,Asia,Nature & Wildlife Adventures,High,30.3308401,71.247499
+443,465,Palau ,OCEANIA,General Sightseeing,Medium,5.3783537,132.9102573
+444,466,Palau ,OCEANIA,Water-Based Activities,Medium,5.3783537,132.9102573
+445,467,Palau ,OCEANIA,Nature & Wildlife Adventures,Medium,5.3783537,132.9102573
+446,468,Panama ,America,General Sightseeing,Medium,8.559559,-81.1308434
+447,469,Panama ,America,Nature & Wildlife Adventures,Medium,8.559559,-81.1308434
+448,470,Paraguay ,America,General Sightseeing,High,-23.3165935,-58.1693445
+449,471,Paraguay ,America,Nature & Wildlife Adventures,High,-23.3165935,-58.1693445
+450,472,Paraguay ,America,Nighttime & Entertainment,High,-23.3165935,-58.1693445
+451,473,Peru ,America,General Sightseeing,Medium,-6.8699697,-75.0458515
+452,474,Peru ,America,Nature & Wildlife Adventures,Medium,-6.8699697,-75.0458515
+453,475,Peru ,America,Food & Drink Experiences,Medium,-6.8699697,-75.0458515
+454,476,Peru ,America,Adventure & Thrill,Medium,-6.8699697,-75.0458515
+455,477,Philippines ,Asia,Food & Drink Experiences,High,12.7503486,122.7312101
+456,478,Philippines ,Asia,General Sightseeing,High,12.7503486,122.7312101
+457,479,Philippines ,Asia,Nature & Wildlife Adventures,High,12.7503486,122.7312101
+458,480,Poland ,Europe,General Sightseeing,Low,52.215933,19.134422
+459,481,Portugal ,Europe,General Sightseeing,Low,39.6621648,-8.1353519
+460,482,Portugal ,Europe,Nature & Wildlife Adventures,Low,39.6621648,-8.1353519
+461,483,Portugal ,Europe,Water-Based Activities,Low,39.6621648,-8.1353519
+462,484,Puerto Rico ,America,General Sightseeing,Medium,18.2247706,-66.4858295
+463,485,Puerto Rico ,America,Water-Based Activities,Medium,18.2247706,-66.4858295
+464,486,Puerto Rico ,America,Nature & Wildlife Adventures,Medium,18.2247706,-66.4858295
+465,487,Puerto Rico ,America,Nighttime & Entertainment,Medium,18.2247706,-66.4858295
+466,488,Qatar ,Asia,General Sightseeing,Very Low,25.3336984,51.2295295
+467,489,Qatar ,Asia,Adventure & Thrill,Very Low,25.3336984,51.2295295
+468,490,Qatar ,Asia,Nature & Wildlife Adventures,Very Low,25.3336984,51.2295295
+469,491,Qatar ,Asia,Water-Based Activities,Very Low,25.3336984,51.2295295
+470,492,Reunion ,Africa,Private & Luxury Tours,Medium,-21.1309332,55.5265771
+471,493,Reunion ,Africa,Nature & Wildlife Adventures,Medium,-21.1309332,55.5265771
+472,494,Reunion ,Africa,Food & Drink Experiences,Medium,-21.1309332,55.5265771
+473,495,Reunion ,Africa,General Sightseeing,Medium,-21.1309332,55.5265771
+474,496,Romania ,Europe,Historical & Cultural Heritage,Medium,45.9852129,24.6859225
+475,497,Romania ,Europe,General Sightseeing,Medium,45.9852129,24.6859225
+476,498,Romania ,Europe,Nature & Wildlife Adventures,Medium,45.9852129,24.6859225
+477,499,Russia ,Asia,General Sightseeing,Low,64.6863136,97.7453061
+478,500,Russia ,Asia,Private & Luxury Tours,Low,64.6863136,97.7453061
+479,501,Rwanda ,Africa,General Sightseeing,Very High,-1.9646631,30.0644358
+480,502,Rwanda ,Africa,Nature & Wildlife Adventures,Very High,-1.9646631,30.0644358
+481,503,Rwanda ,Africa,Adventure & Thrill,Very High,-1.9646631,30.0644358
+482,504,Rwanda ,Africa,Food & Drink Experiences,Very High,-1.9646631,30.0644358
+483,505,Rwanda ,Africa,Historical & Cultural Heritage,Very High,-1.9646631,30.0644358
+484,506,Saint Helena ,Africa,General Sightseeing,Medium,-15.9690718,-5.71295
+485,507,Saint Helena ,Africa,Private & Luxury Tours,Medium,-15.9690718,-5.71295
+486,508,Saint Kitts & Nevis ,America,General Sightseeing,Medium,17.1508813,-62.5852896
+487,509,Saint Kitts & Nevis ,America,Nighttime & Entertainment,Medium,17.1508813,-62.5852896
+488,510,Saint Kitts & Nevis ,America,Nature & Wildlife Adventures,Medium,17.1508813,-62.5852896
+489,511,Saint Kitts & Nevis ,America,Water-Based Activities,Medium,17.1508813,-62.5852896
+490,512,Saint Lucia ,America,General Sightseeing,Medium,13.8250489,-60.975036
+491,513,Saint Lucia ,America,Water-Based Activities,Medium,13.8250489,-60.975036
+492,514,Saint Lucia ,America,Nature & Wildlife Adventures,Medium,13.8250489,-60.975036
+493,515,St Pierre & Miquelon ,America,Historical & Cultural Heritage,Medium,46.7775497,-56.1768672
+494,516,Saint Vincent and the Grenadines ,America,General Sightseeing,Medium,12.90447,-61.2765569
+495,517,Saint Vincent and the Grenadines ,America,Nature & Wildlife Adventures,Medium,12.90447,-61.2765569
+496,518,Samoa ,OCEANIA,General Sightseeing,Medium,-13.7693895,-172.12005
+497,519,Samoa ,OCEANIA,Nature & Wildlife Adventures,Medium,-13.7693895,-172.12005
+498,520,San Marino ,Europe,General Sightseeing,Medium,43.9458623,12.458306
+499,521,San Marino ,Europe,Historical & Cultural Heritage,Medium,43.9458623,12.458306
+500,522,San Marino ,Europe,Nature & Wildlife Adventures,Medium,43.9458623,12.458306
+501,523,San Marino ,Europe,Food & Drink Experiences,Medium,43.9458623,12.458306
+502,524,San Marino ,Europe,Private & Luxury Tours,Medium,43.9458623,12.458306
+503,525,San Marino ,Europe,Shopping & Retail,Medium,43.9458623,12.458306
+504,526,Sao Tome & Principe ,Africa,Water-Based Activities,Medium,0.3264119,6.7300945
+505,527,Saudi Arabia ,Asia,Nighttime & Entertainment,Very Low,25.6242618,42.3528328
+506,528,Saudi Arabia ,Asia,Nature & Wildlife Adventures,Very Low,25.6242618,42.3528328
+507,529,Saudi Arabia ,Asia,Water-Based Activities,Very Low,25.6242618,42.3528328
+508,530,Saudi Arabia ,Asia,General Sightseeing,Very Low,25.6242618,42.3528328
+509,531,Saudi Arabia ,Asia,Historical & Cultural Heritage,Very Low,25.6242618,42.3528328
+510,532,Saudi Arabia ,Asia,Adventure & Thrill,Very Low,25.6242618,42.3528328
+511,533,Senegal ,Africa,Nighttime & Entertainment,High,14.4750607,-14.4529612
+512,534,Senegal ,Africa,General Sightseeing,High,14.4750607,-14.4529612
+513,535,Senegal ,Africa,Shopping & Retail,High,14.4750607,-14.4529612
+514,536,Senegal ,Africa,Adventure & Thrill,High,14.4750607,-14.4529612
+515,537,Senegal ,Africa,Nature & Wildlife Adventures,High,14.4750607,-14.4529612
+516,538,Serbia ,Europe,General Sightseeing,Low,44.0243229,21.0765743
+517,539,Serbia ,Europe,Nature & Wildlife Adventures,Low,44.0243229,21.0765743
+518,540,Serbia ,Europe,Food & Drink Experiences,Low,44.0243229,21.0765743
+519,541,Seychelles ,Africa,Nature & Wildlife Adventures,Medium,-4.6574977,55.4540146
+520,542,Seychelles ,Africa,General Sightseeing,Medium,-4.6574977,55.4540146
+521,543,Seychelles ,Africa,Nighttime & Entertainment,Medium,-4.6574977,55.4540146
+522,544,Seychelles ,Africa,Water-Based Activities,Medium,-4.6574977,55.4540146
+523,545,Sierra Leone ,Africa,General Sightseeing,Very High,8.6400349,-11.8400269
+524,546,Sierra Leone ,Africa,Nighttime & Entertainment,Very High,8.6400349,-11.8400269
+525,547,Singapore ,Asia,General Sightseeing,Very Low,1.357107,103.8194992
+526,548,Singapore ,Asia,Nature & Wildlife Adventures,Very Low,1.357107,103.8194992
+527,549,Singapore ,Asia,Historical & Cultural Heritage,Very Low,1.357107,103.8194992
+528,550,Singapore ,Asia,Nighttime & Entertainment,Very Low,1.357107,103.8194992
+529,551,Slovakia ,Europe,General Sightseeing,Very Low,48.7411522,19.4528646
+530,552,Slovakia ,Europe,Food & Drink Experiences,Very Low,48.7411522,19.4528646
+531,553,Slovenia ,Europe,Water-Based Activities,Very Low,46.1199444,14.8153333
+532,554,Slovenia ,Europe,General Sightseeing,Very Low,46.1199444,14.8153333
+533,555,Slovenia ,Europe,Adventure & Thrill,Very Low,46.1199444,14.8153333
+534,556,Slovenia ,Europe,Nature & Wildlife Adventures,Very Low,46.1199444,14.8153333
+535,557,Slovenia ,Europe,Historical & Cultural Heritage,Very Low,46.1199444,14.8153333
+536,558,Solomon Islands ,OCEANIA,General Sightseeing,High,-8.7053941,159.1070694
+537,559,Solomon Islands ,OCEANIA,Water-Based Activities,High,-8.7053941,159.1070694
+538,560,Solomon Islands ,OCEANIA,Historical & Cultural Heritage,High,-8.7053941,159.1070694
+539,561,Somalia ,Africa,General Sightseeing,Medium,8.3676771,49.083416
+540,562,South Africa ,Africa,Nature & Wildlife Adventures,Medium,-28.8166236,24.991639
+541,563,South Africa ,Africa,General Sightseeing,Medium,-28.8166236,24.991639
+542,564,South Africa ,Africa,Water-Based Activities,Medium,-28.8166236,24.991639
+543,565,Spain ,Europe,General Sightseeing,Very Low,39.3260685,-4.8379791
+544,566,Spain ,Europe,Nature & Wildlife Adventures,Very Low,39.3260685,-4.8379791
+545,567,Spain ,Europe,Historical & Cultural Heritage,Very Low,39.3260685,-4.8379791
+546,568,Spain ,Europe,Nighttime & Entertainment,Very Low,39.3260685,-4.8379791
+547,569,Spain ,Europe,Water-Based Activities,Very Low,39.3260685,-4.8379791
+548,570,Sri Lanka ,Asia,General Sightseeing,Medium,7.5554942,80.7137847
+549,571,Sri Lanka ,Asia,Nature & Wildlife Adventures,Medium,7.5554942,80.7137847
+550,572,Sri Lanka ,Asia,Food & Drink Experiences,Medium,7.5554942,80.7137847
+551,573,Sri Lanka ,Asia,Water-Based Activities,Medium,7.5554942,80.7137847
+552,574,Sudan ,Africa,Nature & Wildlife Adventures,Very High,14.5844444,29.4917691
+553,575,Sudan ,Africa,General Sightseeing,Very High,14.5844444,29.4917691
+554,576,Suriname ,America,General Sightseeing,Medium,4.1413025,-56.0771187
+555,577,Suriname ,America,Shopping & Retail,Medium,4.1413025,-56.0771187
+556,578,Swaziland ,Africa,General Sightseeing,High,-26.5624806,31.3991317
+557,579,Swaziland ,Africa,Nature & Wildlife Adventures,High,-26.5624806,31.3991317
+558,580,Sweden ,Europe,General Sightseeing,Very Low,59.6749712,14.5208584
+559,581,Sweden ,Europe,Historical & Cultural Heritage,Very Low,59.6749712,14.5208584
+560,582,Switzerland ,Europe,General Sightseeing,Very Low,46.7985624,8.2319736
+561,583,Switzerland ,Europe,Water-Based Activities,Very Low,46.7985624,8.2319736
+562,584,Switzerland ,Europe,Adventure & Thrill,Very Low,46.7985624,8.2319736
+563,585,Switzerland ,Europe,Food & Drink Experiences,Very Low,46.7985624,8.2319736
+564,586,Switzerland ,Europe,Nature & Wildlife Adventures,Very Low,46.7985624,8.2319736
+565,587,Syria ,Asia,General Sightseeing,Medium,34.8147886,38.4231781
+566,588,Syria ,Asia,Historical & Cultural Heritage,Medium,34.8147886,38.4231781
+567,589,Syria ,Asia,Nighttime & Entertainment,Medium,34.8147886,38.4231781
+568,590,Syria ,Asia,Adventure & Thrill,Medium,34.8147886,38.4231781
+569,591,Syria ,Asia,Nature & Wildlife Adventures,Medium,34.8147886,38.4231781
+570,592,Taiwan ,Asia,General Sightseeing,Medium,23.9739374,120.9820179
+571,593,Taiwan ,Asia,Food & Drink Experiences,Medium,23.9739374,120.9820179
+572,594,Tajikistan ,Asia,General Sightseeing,High,38.6281733,70.8156541
+573,595,Tajikistan ,Asia,Nature & Wildlife Adventures,High,38.6281733,70.8156541
+574,596,Tajikistan ,Asia,Nighttime & Entertainment,High,38.6281733,70.8156541
+575,597,Tajikistan ,Asia,Historical & Cultural Heritage,High,38.6281733,70.8156541
+576,598,Tanzania ,Africa,Nature & Wildlife Adventures,Medium,-6.5247123,35.7878438
+577,599,Tanzania ,Africa,General Sightseeing,Medium,-6.5247123,35.7878438
+578,600,Tanzania ,Africa,Water-Based Activities,Medium,-6.5247123,35.7878438
+579,601,Tanzania ,Africa,Historical & Cultural Heritage,Medium,-6.5247123,35.7878438
+580,602,Thailand ,Asia,Shopping & Retail,Low,14.8971921,100.83273
+581,603,Thailand ,Asia,Nature & Wildlife Adventures,Low,14.8971921,100.83273
+582,604,Thailand ,Asia,Food & Drink Experiences,Low,14.8971921,100.83273
+583,605,Thailand ,Asia,General Sightseeing,Low,14.8971921,100.83273
+584,606,Thailand ,Asia,Water-Based Activities,Low,14.8971921,100.83273
+585,607,Togo ,Africa,General Sightseeing,Very High,8.7800265,1.0199765
+586,608,Togo ,Africa,Nighttime & Entertainment,Very High,8.7800265,1.0199765
+587,609,Togo ,Africa,Historical & Cultural Heritage,Very High,8.7800265,1.0199765
+588,610,Tonga ,OCEANIA,General Sightseeing,Medium,-19.9160819,-175.202642
+589,611,Trinidad & Tobago ,America,General Sightseeing,Medium,10.7466905,-61.0840075
+590,612,Trinidad & Tobago ,America,Nature & Wildlife Adventures,Medium,10.7466905,-61.0840075
+591,613,Trinidad & Tobago ,America,Water-Based Activities,Medium,10.7466905,-61.0840075
+592,614,Tunisia ,Africa,Water-Based Activities,Low,33.8439408,9.400138
+593,615,Tunisia ,Africa,Historical & Cultural Heritage,Low,33.8439408,9.400138
+594,616,Tunisia ,Africa,General Sightseeing,Low,33.8439408,9.400138
+595,617,Tunisia ,Africa,Nighttime & Entertainment,Low,33.8439408,9.400138
+596,618,Turkey ,Asia,General Sightseeing,Low,39.294076,35.2316631
+597,619,Turkey ,Asia,Private & Luxury Tours,Low,39.294076,35.2316631
+598,620,Turkey ,Asia,Nature & Wildlife Adventures,Low,39.294076,35.2316631
+599,621,Turkey ,Asia,Adventure & Thrill,Low,39.294076,35.2316631
+600,622,Turkey ,Asia,Historical & Cultural Heritage,Low,39.294076,35.2316631
+601,623,Turkey ,Asia,Shopping & Retail,Low,39.294076,35.2316631
+602,624,Turkmenistan ,Asia,General Sightseeing,Low,39.3763807,59.3924609
+603,625,Turkmenistan ,Asia,Historical & Cultural Heritage,Low,39.3763807,59.3924609
+604,632,Tuvalu ,OCEANIA,Nature & Wildlife Adventures,Medium,-8.6405212,179.1582918
+605,633,Tuvalu ,OCEANIA,General Sightseeing,Medium,-8.6405212,179.1582918
+606,634,Uganda ,Africa,General Sightseeing,Very High,1.5333554,32.2166578
+607,635,Uganda ,Africa,Adventure & Thrill,Very High,1.5333554,32.2166578
+608,636,Ukraine ,Asia,Adventure & Thrill,Low,49.4871968,31.2718321
+609,637,Ukraine ,Asia,General Sightseeing,Low,49.4871968,31.2718321
+610,638,Ukraine ,Asia,Historical & Cultural Heritage,Low,49.4871968,31.2718321
+611,639,Ukraine ,Asia,Nature & Wildlife Adventures,Low,49.4871968,31.2718321
+612,640,United Kingdom ,Europe,General Sightseeing,Very Low,54.7023545,-3.2765753
+613,641,United Kingdom ,Europe,Historical & Cultural Heritage,Very Low,54.7023545,-3.2765753
+614,642,United Kingdom ,Europe,Nature & Wildlife Adventures,Very Low,54.7023545,-3.2765753
+615,643,United States ,America,General Sightseeing,Very Low,39.7837304,-100.445882
+616,644,United States ,America,Nature & Wildlife Adventures,Very Low,39.7837304,-100.445882
+617,645,United States ,America,Historical & Cultural Heritage,Very Low,39.7837304,-100.445882
+618,646,Uruguay ,America,General Sightseeing,Low,-32.8755548,-56.0201525
+619,647,Uruguay ,America,Nighttime & Entertainment,Low,-32.8755548,-56.0201525
+620,648,Uruguay ,America,Shopping & Retail,Low,-32.8755548,-56.0201525
+621,649,Uzbekistan ,Asia,General Sightseeing,High,41.32373,63.9528098
+622,650,Uzbekistan ,Asia,Nature & Wildlife Adventures,High,41.32373,63.9528098
+623,651,Uzbekistan ,Asia,Historical & Cultural Heritage,High,41.32373,63.9528098
+624,652,Uzbekistan ,Asia,Nighttime & Entertainment,High,41.32373,63.9528098
+625,653,Vanuatu ,OCEANIA,General Sightseeing,High,-16.5255069,168.1069154
+626,654,Vanuatu ,OCEANIA,Nature & Wildlife Adventures,High,-16.5255069,168.1069154
+627,655,Vanuatu ,OCEANIA,Water-Based Activities,High,-16.5255069,168.1069154
+628,656,Venezuela ,America,General Sightseeing,Medium,8.0018709,-66.1109318
+629,657,Venezuela ,America,Nature & Wildlife Adventures,Medium,8.0018709,-66.1109318
+630,658,Venezuela ,America,Adventure & Thrill,Medium,8.0018709,-66.1109318
+631,659,Venezuela ,America,Water-Based Activities,Medium,8.0018709,-66.1109318
+632,660,Vietnam ,Asia,General Sightseeing,Medium,15.9266657,107.9650855
+633,661,Vietnam ,Asia,Nature & Wildlife Adventures,Medium,15.9266657,107.9650855
+634,662,Vietnam ,Asia,Historical & Cultural Heritage,Medium,15.9266657,107.9650855
+635,663,Vietnam ,Asia,Water-Based Activities,Medium,15.9266657,107.9650855
+636,664,Virgin Islands ,America,General Sightseeing,Medium,17.789187,-64.7080574
+637,665,Virgin Islands ,America,Nature & Wildlife Adventures,Medium,17.789187,-64.7080574
+638,666,Virgin Islands ,America,Nighttime & Entertainment,Medium,17.789187,-64.7080574
+639,667,Virgin Islands ,America,Water-Based Activities,Medium,17.789187,-64.7080574
+640,668,Wallis and Futuna ,OCEANIA,Nature & Wildlife Adventures,Medium,-13.289402,-176.204224
+641,669,Wallis and Futuna ,OCEANIA,General Sightseeing,Medium,-13.289402,-176.204224
+642,670,West Bank ,Asia,General Sightseeing,Medium,44.9719278,-93.2463486
+643,671,West Bank ,Asia,Water-Based Activities,Medium,44.9719278,-93.2463486
+644,672,Western Sahara ,Africa,General Sightseeing,Medium,24.1797324,-13.7667848
+645,673,Yemen ,Asia,General Sightseeing,High,16.3471243,47.8915271
+646,674,Zambia ,Africa,Nature & Wildlife Adventures,Very High,-14.5189121,27.5589884
+647,675,Zambia ,Africa,General Sightseeing,Very High,-14.5189121,27.5589884
+648,676,Zambia ,Africa,Private & Luxury Tours,Very High,-14.5189121,27.5589884
+649,677,Zambia ,Africa,Food & Drink Experiences,Very High,-14.5189121,27.5589884
+650,678,Zimbabwe ,Africa,Nature & Wildlife Adventures,Very High,-18.4554963,29.7468414
+651,679,Zimbabwe ,Africa,General Sightseeing,Very High,-18.4554963,29.7468414
+652,680,Zimbabwe ,Africa,Nighttime & Entertainment,Very High,-18.4554963,29.7468414
+653,681,Zimbabwe ,Africa,Private & Luxury Tours,Very High,-18.4554963,29.7468414
+654,682,Zimbabwe ,Africa,Food & Drink Experiences,Very High,-18.4554963,29.7468414
